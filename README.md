@@ -1,5 +1,5 @@
 ## colorize.sh
-https://colorize.sh
+Incredibly insecure way to add colours to bash scripts.
 
 https://www.github.com/kolonuk/colorize.sh
 
